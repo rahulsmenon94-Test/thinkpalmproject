@@ -1,4 +1,3 @@
-# utils/data_generator.py
 from faker import Faker
 fake = Faker()
 

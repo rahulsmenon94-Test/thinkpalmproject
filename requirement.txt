@@ -1,3 +1,6 @@
 pytest
 requests
+pyyaml
+faker
+allure-pytest
 pytest-html
